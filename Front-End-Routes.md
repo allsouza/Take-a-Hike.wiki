@@ -21,11 +21,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
        * `FollowersIndex`
 * `/users`
   * `UsersIndex`
-* `/trail/new`
+* `/trails/new`
     * `TrailForm`
-* `Trails/:trailId`
+* `trails/:trailId`
      * `TrailShow`
-* `Trails:trailId`
-     * `CompleteQuestForm`
 * `/review/new`
      * `ReviewForm`
