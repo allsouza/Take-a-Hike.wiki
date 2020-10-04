@@ -26,8 +26,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
        * `FollowersIndex`
 * `/users`
   * `UsersIndex`
-* `/trails/new`
-    * `TrailForm`
 * `trails/:trailId`
      * `TrailShow`
      * `EditTrail` (delete trail here)
@@ -36,3 +34,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/review/:reviewId`
      * `EditReview`
      * `DeleteReview`
+
+# Bonus
+ * `/trails/new`
+    * `TrailForm`
