@@ -3,7 +3,7 @@
 ```
 {
   entities: {
-    hikes: {
+    trails: {
       1: {
         id: 1,
         name: "Boulder Skyline Traverse",
@@ -19,7 +19,8 @@
         reviewIds: [6, 7, 12],
         conditionSatus: "All Clear",
         conditionDetails: "Dry",
-        totalHikes: 152
+        totalHikes: 152,
+        averageRating: 4.3
       },
       2: {
         id: 2,
@@ -36,7 +37,8 @@
         reviewIds: [6, 7, 12],
         conditionSatus: "All Clear",
         conditionDetails: "Dry",
-        totalHikes: 519
+        totalHikes: 519,
+        averageRating: 4.3
       },
     users: {
       1: {
@@ -79,7 +81,8 @@
       },
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    filters:
   },
   errors: {
     login: ["Incorrect username or password"],
