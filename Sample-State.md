@@ -1,3 +1,6 @@
+### Take A Hike Sample State
+
+```
 {
   entities: {
     hikes: {
@@ -85,3 +88,4 @@
   },
   session: { currentUserId: 15 }
 }
+```
