@@ -25,5 +25,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `TrailForm`
 * `trails/:trailId`
      * `TrailShow`
+     * `EditTrail` (delete trail here)
 * `/review/new`
      * `ReviewForm`
+     * `EditReview`
+     * `DeleteReview`
