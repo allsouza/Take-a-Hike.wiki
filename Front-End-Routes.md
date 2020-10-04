@@ -1,10 +1,11 @@
-Components are organized as follows:
+#Components
 
 * `Root`
     * `App`
       * `Navbar`
       * `Footer`
 
+#Routes
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 * /
