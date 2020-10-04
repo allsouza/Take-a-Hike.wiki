@@ -19,7 +19,6 @@
         reviewIds: [6, 7, 12],
         conditionSatus: "All Clear",
         conditionDetails: "Dry",
-        totalHikes: 152,
         averageRating: 4.3
       },
       2: {
@@ -37,7 +36,6 @@
         reviewIds: [6, 7, 12],
         conditionSatus: "All Clear",
         conditionDetails: "Dry",
-        totalHikes: 519,
         averageRating: 4.3
       },
     users: {
