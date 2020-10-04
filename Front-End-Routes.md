@@ -1,11 +1,11 @@
-#Components
+# Components
 
 * `Root`
     * `App`
       * `Navbar`
       * `Footer`
 
-#Routes
+# Routes
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 * /
