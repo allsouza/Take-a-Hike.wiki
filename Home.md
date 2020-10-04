@@ -8,4 +8,4 @@ Welcome to the Take-a-Hike wiki!
 * MVP
 * Sample State
 * Schema
-* [Frontend Routes](https://github.com/allsouza/Take-a-Hike/wiki/Front-End-Routes) and Components 
+* [Frontend Routes and Components](https://github.com/allsouza/Take-a-Hike/wiki/Front-End-Routes)  
