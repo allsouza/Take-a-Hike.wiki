@@ -3,12 +3,12 @@
 * `Root`
     * `App`
       * `Navbar`
-      * `Splash
+      * `Splash`
       * `Footer`
     * `Auth`
       * `Navbar`
-      * `routed components
-      * `footer
+      * `routed components`
+      * `footer`
 # Routes
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
