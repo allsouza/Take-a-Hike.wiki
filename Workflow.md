@@ -1,4 +1,5 @@
 Do all your work in your local feature branch (constant commits but no push)
+Don't forget to npm install on backend dir and frontend dir after pulling from `master`
 
 Done and ready to pull:
 1. Do a final commit in your feature branch
